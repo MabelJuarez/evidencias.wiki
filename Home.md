@@ -24,7 +24,7 @@ Software: Programa informático, esto es, un conjunto de instrucciones, algoritm
 
 **- Partes de una computadora:**
 
-* Hardware:
+_* Hardware:_
 
 1. CPU
 2. Placa madre
@@ -36,21 +36,21 @@ Software: Programa informático, esto es, un conjunto de instrucciones, algoritm
 8. Tarjeta de interfaz de red
 
 
-* Software:
+_* Software:_
 
 1. Sistema Operativo
 2. Navegadores Web
 3. Antivirus
 4. Paquetes de ofimática
 
-* Periféricos de Entrada:
+_* Periféricos de Entrada:_
 
 1. Mouse
 2. Teclado
 3. Micrófono
 4. Cámara
 
-* Periféricos de Salida:
+_* Periféricos de Salida:_
 
 1. Monitor
 2. Altavoces
@@ -98,5 +98,27 @@ Para hacer la conversión de decimal a binario, hay que ir dividiendo el número
 Es una cadena finita de bits que son manejados como un conjunto por la máquina.
 
 ### _SESIÓN 4_
+
+**-Introducción rápida a Python3:** 
+
+Python es un lenguaje de alto nivel de programación interpretado cuya filosofía hace hincapié en la legibilidad de su código, se utiliza para desarrollar aplicaciones de todo tipo.
+
+**-Asignación**
+
+**-Control de flujo**
+
+**-Manejo de datos**
+
+**-Funciones**
+
+**-Lenguajes de programación compilados e interpretados:**
+
+_* Compilados:_
+
+Un lenguaje compilado es un lenguaje de programación cuya implementaciones es normalmente compiladores y no intérpretes.
+
+_* Interpretados:_
+
+Un lenguaje interpretado es un lenguaje de programación para el que la mayoría de sus implementaciones ejecuta las instrucciones directamente, sin una previa compilación del programa a instrucciones en lenguaje máquina.
 
 
