@@ -205,10 +205,11 @@ Una tabla de verdad muestra el valor de verdad es una proposición compuesta, pa
 
 **-También se aprendió a como hacer el diagrama de un circuito mediante la tabla de verdad.**
 
+![](https://0812mejm.blogspot.com/2023/09/blog-post.html)
 
 ***
 
-###_SESIÓN 8_
+### _SESIÓN 8_
 
 **-Se enseño el uso de un simulador para el cableado de los circuitos**
 
