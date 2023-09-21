@@ -185,9 +185,9 @@ _-Pseudocódigo:_
 
 **Simbología:**
 
-"+" = OR = v
-"*" = AND = ^
-"-" = NOT = ¬
+* "+" = OR = v
+* "*" = AND = ^
+* "-" = NOT = ¬
 
 Una tabla de verdad muestra el valor de verdad es una proposición compuesta, para la combinación de verdad que se pueda asignar.
 
@@ -253,11 +253,15 @@ El 74181 es una unidad aritmético lógica bit slice implementada como un circui
 
 _-Sumador:_
 
-Pin Out (74283): Es un sumador completo binario de 4 bits de alta velocidad con acarreo interno; acepta 2 palabras binarias de 4 bits (A1 - A4, B1 - B4) y una entrada de acarreo (C0). Genera una suma de salida binaria (R1 - R4) y una salida de acarreo (C4) desde el bit de mayor significado.
+* Pin Out (74283): 
+
+Es un sumador completo binario de 4 bits de alta velocidad con acarreo interno; acepta 2 palabras binarias de 4 bits (A1 - A4, B1 - B4) y una entrada de acarreo (C0). Genera una suma de salida binaria (R1 - R4) y una salida de acarreo (C4) desde el bit de mayor significado.
 
 _-Comparador:_
 
-Pin Out (7485): Es un circuito integrado que compara dos valores binario (A & B) de 4 bits, tiene tres salidas como resultado de la comparación las cuales son A>B, A<B & A=B. Las salidas depende de la comparación realizada con las magnitudes de los valores de entrada.
+* Pin Out (7485):
+
+Es un circuito integrado que compara dos valores binario (A & B) de 4 bits, tiene tres salidas como resultado de la comparación las cuales son A>B, A<B & A=B. Las salidas depende de la comparación realizada con las magnitudes de los valores de entrada.
 
 
 ***
