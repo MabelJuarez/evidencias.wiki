@@ -97,6 +97,10 @@ Para hacer la conversión de decimal a binario, hay que ir dividiendo el número
 **-¿Que es una palabra en el CPU?:** 
 Es una cadena finita de bits que son manejados como un conjunto por la máquina.
 
+
+***
+
+
 ### _SESIÓN 4_
 
 **-Introducción rápida a Python3:** 
@@ -115,10 +119,111 @@ Python es un lenguaje de alto nivel de programación interpretado cuya filosofí
 
 _* Compilados:_
 
-Un lenguaje compilado es un lenguaje de programación cuya implementaciones es normalmente compiladores y no intérpretes.
+Un lenguaje requieren un paso extra, pues deben compilar el código al lenguaje de la máquina antes de ser ejecutado. Esto quiere decir que estos lenguajes crean un compilado de nuestro archivo con el lenguaje de programación original, llamado «ejecutable». Estos ejecutables los conocemos como archivos .exe .dll o .bit. Dentro de esta categoría existen lenguajes de programación como C, C++ y Java.
 
 _* Interpretados:_
 
-Un lenguaje interpretado es un lenguaje de programación para el que la mayoría de sus implementaciones ejecuta las instrucciones directamente, sin una previa compilación del programa a instrucciones en lenguaje máquina.
+Los lenguajes interpretados son aquellos que convierten su lenguaje al de la máquina a medida que ejecutan el código. Es decir, el lenguaje interpretado es el lenguaje que entendemos como programadores, basado en palabras clave, se traduce al lenguaje que entiende el procesador, caracterizado por tener valores ‘1’ y ‘0’.
+
+
+***
+
+### _SESIÓN 5_
+
+
+***
+
+### _SESIÓN 6_
+
+**-Tarea: Hacer un Menú en Python que contenga:**
+
+* Binario a decimal
+* Decimal a binario
+* Operaciones Básicas
+
+**Investigar:**
+
+_-Tablas de verdad:_
+
+Es un procedimiento gráfico que permite determinar los posibles valores de verdad de una proposición compuesta, a partir de las combinaciones de los valores de verdad de las proposiciones simples que las componen.
+
+_-Circuitos integrados:_ 
+
+Un circuito integrado, también conocido como chip o microchip, es una estructura de pequeñas dimensiones del material semiconductor, normalmente silicio, de algunos milímetros cuadrados de superficie, usados en relojes, automóviles, televisores, celulares, computadoras, etc...
+
+_-Algebra booleana:_ 
+
+El álgebra booleana se utiliza para modelar los circuitos electrónicos. Un dispositivo electrónico está constituido por un número de circuitos. Cada circuito puede diseñarse aplicando las reglas del álgebra de Boole. Los elementos básicos de los circuitos se denominan compuertas.
+
+_-Representación de datos:_ 
+
+Consiste en organizar y estructurar datos que e hayan recopilado con la finalidad de convertirlos en información, de manera que esta pueda ser utilizada para alcanzar determinado objetivo.
+
+**-Se explico el ejercicio de convertir de Binario a Decimal en la clase.**
+
+**-Hicimos un diagrama de flujo y un pseudocódigo en clase:**
+
+_-Pseudocódigo:_
+
+1. Obtener el binario
+2. Validar si el carácter == 1
+3. Elevar al cuadrado a la posición y súmalo al resultado
+4. Siguiente caracter
+5. Validar la longitud de la cadena
+6. Imprimir
+
+
+***
+
+### _SESIÓN 7_
+
+**-Tablas de verdad:**
+
+**Simbología:**
+
+"+" = OR = v
+"*" = AND = ^
+"-" = NOT = ¬
+
+Una tabla de verdad muestra el valor de verdad es una proposición compuesta, para la combinación de verdad que se pueda asignar.
+
+**-Operadores lógicos:** AND, OR, NOT
+
+-Tabla de verdad AND: Las entradas deben ser ambas 1 para que la salida sea 1 si no, es 0.
+
+![](https://1.bp.blogspot.com/drive-storage/APZSt_dv4mMQqTT_lyU8XlkyA3AHchkT3wGSD5JMuLdbOt37CRX-7xB2bRt-x_QdGNLEB7BSNhaTyiXk8uD0t57qISBXnx-FrxmikzFFadRjYw=s320)
+
+-Tabla de verdad OR: Al menos una de las entradas debe de ser 1 para que la salida sea 1.
+
+![](https://1.bp.blogspot.com/drive-storage/APZSt_fO3qTPxrDFRe0xpC9DlQW82M6LH_2jzA1neDgNx9fCUKvjKoce4sIOuJOKPTRrdekp9tqMuf6NXj6WAU-XYn_-ilXT82ahEr41rN-W=s320)
+
+-Tabla de verdad NOT:  La salida será lo contrario a la entrada.
+
+![](https://1.bp.blogspot.com/drive-storage/APZSt_cUZjlsItU_IB0awhOYk-Rsqs24IG1vNkhAjByGDvKypAAi-mB4d_csLtYVVzGQbsbzxsBxSX-CV6afuDPW431ogsYH1ccLSmb8E4L73w=s320)
+
+**-Se enseño como utilizar la tabla de verdad con AND, OT Y NOT:** Con las formulas (A+B)C + (CB) + (A+B) y AB NOT C + NOT (CB)A + NOT A CB + NOT B(C+A)
+
+**-También se aprendió a como hacer el diagrama de un circuito mediante la tabla de verdad.**
+
+
+***
+
+###_SESIÓN 8_
+
+**-Se enseño el uso de un simulador para el cableado de los circuitos**
+
+_**-Pinouts**_
+
+_* Pin Out OR (7432):_ Un lenguaje interpretado es un lenguaje de programación para el que la mayoría de sus implementaciones ejecuta las instrucciones directamente, sin una previa compilación del programa a instrucciones en lenguaje máquina.
+
+_* Pin Out NOT (7404):_ El circuito integrado TTL 7404 cuenta con 6 inversores independientes con tecnología TTL. Cada inversor puede ser usado sin la necesidad de conectar los demás. Su salida es el estado inverso a su entrada, la cual no debe ser superior al voltaje de alimentación del circuito integrado.
+
+_* Pin Out AND (7408):_ Circuito integrado TTL 7408 que consta de cuatro compuertas AND de dos entradas independientes. El 7408 se caracteriza por la operación catálogo. Entrada y salida TTL, este dispositivo consta de cuatro puertas independientes.
+
+Explicación de PIN para construir compuertas lógicas: Las Compuertas Lógicas son circuitos electrónicos conformados internamente por transistores que se encuentran con arreglos especiales con los que otorgan señales de voltaje como resultado o una salida de forma booleana, están obtenidos por operaciones lógicas binarias (suma, multiplicación).
+
+_* Pin Out ALU (74181):_ El 74181 es una unidad aritmético lógica bit slice implementada como un circuito integrado TTL de la serie 7400. Fue la primera ALU completa en un simple chip. Fue utilizado como el núcleo aritmético/lógico en los CPU de muchos minicomputadores históricamente significativos y en otros dispositivos.
+
+
 
 
