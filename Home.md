@@ -72,6 +72,10 @@ Es un sistema que proporciona recursos, datos, servicios o programas a otros ord
 
 Un computador es una máquina electrónica que está diseñada para realizar tareas específicas. En muchos países se le conoce como computadora u ordenador, pero todas estas palabras se refieren a lo mismo.
 
+
+***
+
+
 ### _SESIÓN 3_
 
 **-Sistema numérico binario:** 
@@ -205,7 +209,7 @@ Una tabla de verdad muestra el valor de verdad es una proposición compuesta, pa
 
 **-También se aprendió a como hacer el diagrama de un circuito mediante la tabla de verdad.**
 
-![](https://0812mejm.blogspot.com/2023/09/blog-post.html)
+
 
 ***
 
@@ -213,17 +217,54 @@ Una tabla de verdad muestra el valor de verdad es una proposición compuesta, pa
 
 **-Se enseño el uso de un simulador para el cableado de los circuitos**
 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRR9DzzLWYZ2_Ait9d5uFS_xQJmyI1HFwUn6noZlSC2Vg7UQJeJ_grsQof5tDIf3I12vtukBDEbNMuls9Pg_jpisqLfdMzWNuwdvIY3nZ8fZV15H0KJ8hsHKlun9cy-CHzt6_opt9ETfrw8P5z4ejBPxIXjrHVYOP5NrESWNz_ay0VdF2Opi7fAiaFsv0/w945-h600-p-k-no-nu/ejercicio1.jpeg)
+
 _**-Pinouts**_
 
 _* Pin Out OR (7432):_ Un lenguaje interpretado es un lenguaje de programación para el que la mayoría de sus implementaciones ejecuta las instrucciones directamente, sin una previa compilación del programa a instrucciones en lenguaje máquina.
 
-_* Pin Out NOT (7404):_ El circuito integrado TTL 7404 cuenta con 6 inversores independientes con tecnología TTL. Cada inversor puede ser usado sin la necesidad de conectar los demás. Su salida es el estado inverso a su entrada, la cual no debe ser superior al voltaje de alimentación del circuito integrado.
+![](https://teknomovo.com.mx/wp-content/uploads/2021/07/74LS32-Pinout.gif)
 
-_* Pin Out AND (7408):_ Circuito integrado TTL 7408 que consta de cuatro compuertas AND de dos entradas independientes. El 7408 se caracteriza por la operación catálogo. Entrada y salida TTL, este dispositivo consta de cuatro puertas independientes.
+_* Pin Out NOT (7404):_ 
+
+El circuito integrado TTL 7404 cuenta con 6 inversores independientes con tecnología TTL. Cada inversor puede ser usado sin la necesidad de conectar los demás. Su salida es el estado inverso a su entrada, la cual no debe ser superior al voltaje de alimentación del circuito integrado.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpIQ3h_zTfag9iXkfpqrc0cTrMieyK3yJg8iUG3m5gzY_4XZlaUvUzZnSdWSycRjnqjcA&usqp=CAU)
+
+_* Pin Out AND (7408):_ 
+
+Circuito integrado TTL 7408 que consta de cuatro compuertas AND de dos entradas independientes. El 7408 se caracteriza por la operación catálogo. Entrada y salida TTL, este dispositivo consta de cuatro puertas independientes.
+
+![](https://i.pinimg.com/originals/08/54/32/085432e5227146db32239ae2ae4919d3.gif)
 
 Explicación de PIN para construir compuertas lógicas: Las Compuertas Lógicas son circuitos electrónicos conformados internamente por transistores que se encuentran con arreglos especiales con los que otorgan señales de voltaje como resultado o una salida de forma booleana, están obtenidos por operaciones lógicas binarias (suma, multiplicación).
 
-_* Pin Out ALU (74181):_ El 74181 es una unidad aritmético lógica bit slice implementada como un circuito integrado TTL de la serie 7400. Fue la primera ALU completa en un simple chip. Fue utilizado como el núcleo aritmético/lógico en los CPU de muchos minicomputadores históricamente significativos y en otros dispositivos.
+_* Pin Out ALU (74181):_ 
+
+El 74181 es una unidad aritmético lógica bit slice implementada como un circuito integrado TTL de la serie 7400. Fue la primera ALU completa en un simple chip. Fue utilizado como el núcleo aritmético/lógico en los CPU de muchos minicomputadores históricamente significativos y en otros dispositivos.
+
+
+***
+
+
+### _SESIÓN 9_
+
+**Se explico nuevos Pin Out, Sumadores y Comparador:**
+
+_-Sumador:_
+
+Pin Out (74283): Es un sumador completo binario de 4 bits de alta velocidad con acarreo interno; acepta 2 palabras binarias de 4 bits (A1 - A4, B1 - B4) y una entrada de acarreo (C0). Genera una suma de salida binaria (R1 - R4) y una salida de acarreo (C4) desde el bit de mayor significado.
+
+_-Comparador:_
+
+Pin Out (7485): Es un circuito integrado que compara dos valores binario (A & B) de 4 bits, tiene tres salidas como resultado de la comparación las cuales son A>B, A<B & A=B. Las salidas depende de la comparación realizada con las magnitudes de los valores de entrada.
+
+
+***
+
+### _SESIÓN 10_
+
+Realizamos más ejercicios de cableados con sus respectivos diagramas y tablas de verdad.
 
 
 
